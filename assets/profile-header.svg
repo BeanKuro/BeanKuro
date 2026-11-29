@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">KuroBean — Software Engineer</title>
+  <desc id="desc">Full-stack, infrastructure, AI and automation. A dark navy banner with mint and blue connected system nodes.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1725" />
+      <stop offset="1" stop-color="#12283a" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#76e0bf" />
+      <stop offset="1" stop-color="#85baff" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="20" fill="url(#background)" />
+  <path d="M770 0v300M870 0v300M970 0v300M1070 0v300M1170 0v300M740 50h460M740 150h460M740 250h460" stroke="#adc6de" stroke-opacity=".06" />
+  <rect x="52" y="54" width="40" height="4" rx="2" fill="#76e0bf" />
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="52" y="101" fill="#b5c6d8" font-size="18" letter-spacing="3">SOFTWARE ENGINEER</text>
+    <text x="48" y="177" fill="#f4f8fc" font-size="68" font-weight="700" letter-spacing="-2">KuroBean</text>
+    <text x="52" y="228" fill="#b5c6d8" font-size="22">Full-stack · Infrastructure · AI &amp; Automation</text>
+  </g>
+  <g fill="none" stroke="url(#accent)" stroke-width="2">
+    <path d="M820 101h75v99h89M895 150h130" opacity=".65" />
+    <rect x="772" y="73" width="96" height="56" rx="12" fill="#132c3b" />
+    <rect x="984" y="172" width="112" height="56" rx="12" fill="#132c3b" />
+    <rect x="1025" y="122" width="62" height="56" rx="12" fill="#142d43" />
+    <path d="m803 94-9 7 9 7m34-14 9 7-9 7m-13-19-8 24" stroke="#9debd4" />
+    <path d="M1005 191h69m-69 10h44m-44 10h57" stroke="#a2cafa" />
+    <path d="M1046 141h20m-20 9h20m-20 9h20" stroke="#a2cafa" />
+  </g>
+  <circle cx="895" cy="150" r="6" fill="#76e0bf" />
+  <circle cx="895" cy="150" r="14" fill="none" stroke="#76e0bf" stroke-opacity=".2" />
+</svg>
